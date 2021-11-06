@@ -10,7 +10,11 @@
 
 - [最新版 v1.0.0](downloads/MultiCommentViewer_v1.0.0_stable.zip)
 
-## 使い方
+## インストール
+
+[本家の導入手順](https://github.com/CommentViewerCollection/MultiCommentViewer/wiki/%E5%B0%8E%E5%85%A5%E6%89%8B%E9%A0%86)を参照して下さい。
+
+## ミクチャのライブコメントを取得する方法
 
 ![](resources/howto.png)
 
@@ -24,7 +28,7 @@
 
 ## その他の機能
 
-オプションでコメントの色などの設定、棒読みちゃん連携ができます。
+[オプションでコメントの表示設定](https://github.com/CommentViewerCollection/MultiCommentViewer/wiki/%E6%A9%9F%E8%83%BD%E8%AA%AC%E6%98%8E)、[棒読みちゃん連携](https://github.com/CommentViewerCollection/MultiCommentViewer/wiki/Mirrativ%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%E3%82%92%E6%A3%92%E8%AA%AD%E3%81%BF%E3%81%A1%E3%82%83%E3%82%93%E3%81%AB%E8%AA%AD%E3%82%93%E3%81%A7%E3%82%82%E3%82%89%E3%81%86%EF%BC%88%E9%85%8D%E4%BF%A1%E8%80%85%E5%90%91%E3%81%91%EF%BC%89)ができます。リンク先は本家の説明ページです。
 
 コメジェネ連携、コメント投稿は非対応です。
 
