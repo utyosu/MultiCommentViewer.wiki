@@ -8,8 +8,26 @@
 
 ## ダウンロード
 
-- [最新版 v1.0.0](https://drive.google.com/file/d/1mbSDskhDkOgwjpZI7T6g66qEje2-YLIP/view?usp=sharing)
+- [最新版 v1.0.0](downloads/MultiCommentViewer_v1.0.0_stable.zip)
 
 ## 使い方
 
-TODO
+![](resources/howto.png)
+
+①接続を追加をクリックします
+
+②項目が出てくるので「URL、放送ID等」のところに https://mixch.tv/u/ユーザーID/live という形式で入力します。
+
+③「接続」ボタンを押すとコメントが表示されます。
+
+## その他の機能
+
+オプションでコメントの色などの設定、棒読みちゃん連携ができます。
+
+コメジェネ連携、コメント投稿は非対応です。
+
+## 問い合わせ
+
+不具合報告、改善要望、質問などは [Twitter うちょちゃ](https://twitter.com/utyocha) までお願いします。
+
+直接GitHubにissueを立てたり、Pull Requestを立ててもOKです。
