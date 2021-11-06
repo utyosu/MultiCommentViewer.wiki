@@ -28,9 +28,19 @@
 
 ## その他の機能
 
-[オプションでコメントの表示設定](https://github.com/CommentViewerCollection/MultiCommentViewer/wiki/%E6%A9%9F%E8%83%BD%E8%AA%AC%E6%98%8E)、[棒読みちゃん連携](https://github.com/CommentViewerCollection/MultiCommentViewer/wiki/Mirrativ%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%E3%82%92%E6%A3%92%E8%AA%AD%E3%81%BF%E3%81%A1%E3%82%83%E3%82%93%E3%81%AB%E8%AA%AD%E3%82%93%E3%81%A7%E3%82%82%E3%82%89%E3%81%86%EF%BC%88%E9%85%8D%E4%BF%A1%E8%80%85%E5%90%91%E3%81%91%EF%BC%89)ができます。リンク先は本家の説明ページです。
+- [オプションでコメントの表示設定](https://github.com/CommentViewerCollection/MultiCommentViewer/wiki/%E6%A9%9F%E8%83%BD%E8%AA%AC%E6%98%8E)
+- [棒読みちゃん連携](https://github.com/CommentViewerCollection/MultiCommentViewer/wiki/Mirrativ%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%E3%82%92%E6%A3%92%E8%AA%AD%E3%81%BF%E3%81%A1%E3%82%83%E3%82%93%E3%81%AB%E8%AA%AD%E3%82%93%E3%81%A7%E3%82%82%E3%82%89%E3%81%86%EF%BC%88%E9%85%8D%E4%BF%A1%E8%80%85%E5%90%91%E3%81%91%EF%BC%89)
 
 コメジェネ連携、コメント投稿は非対応です。
+
+## よくあるかもしれない質問
+
+|質問|回答|
+|---|---|
+|過去のコメントは取得できますか？|できません。|
+|ぽいぽいの数がアプリの表示と違いませんか？|仕様です。総数は同じになるはずです。<br><br>アプリは一定時間内に貰ったぽいぽいをまとめて表示しているようです。<br>MultiCommentViewerでは指定時間内に来たものをまとめて表示します。<br>まとめる期間の違いにより表示個数にばらつきが出ます。|
+|アイテム名が表示されません。|新アイテムはMultiCommentViewerの更新が必要です。<br>連絡を頂ければ対応します。|
+|スタンプの名称は正式ですか？|分からなかったので勝手に命名しました。|
 
 ## 問い合わせ
 
