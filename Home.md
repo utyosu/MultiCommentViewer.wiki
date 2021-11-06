@@ -34,6 +34,6 @@
 
 ## 問い合わせ
 
-不具合報告、改善要望、質問などは [Twitter うちょちゃ](https://twitter.com/utyocha) までお願いします。
+不具合報告、改善要望、質問などは [Twitter うちょちゃ](https://twitter.com/utyocha) までリプもしくはDMをお願いします。
 
-直接GitHubにissueを立てたり、Pull Requestを立ててもOKです。
+分かる人は直接GitHubにissueを立てたり、Pull Requestを立ててもOKです。
