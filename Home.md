@@ -8,7 +8,10 @@
 
 ## ダウンロード
 
-- [最新版 v1.0.0](downloads/MultiCommentViewer_v1.0.0_stable.zip)
+|version|更新内容|
+--|--
+|[v1.0.1](downloads/MultiCommentViewer_v1.0.1_stable.zip) (最新版)|ミクリンピック系アイテム名の追加|
+|[v1.0.0](downloads/MultiCommentViewer_v1.0.0_stable.zip)|初期リリース|
 
 ## インストール
 
