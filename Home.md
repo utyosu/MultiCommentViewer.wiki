@@ -6,15 +6,12 @@
 
 [様々なサイトに対応している本家MultiCommentViewer](https://ryu-s.github.io/app/multicommentviewer)と異なり、ミクチャのみ対応しています。
 
-素敵な本家にミクチャのコメントを取得する機能を取り込んで頂きました！
-
-アイテムが追加される度にリソースの更新が必要なのでミクチャ専用版はダウンロードできるようにしますが、この問題が解消したら本家に統一したいと思います。
-
 ## ダウンロード
 
 |version|更新内容|
 --|--
-|[v1.0.3](downloads/MultiCommentViewer_v1.0.3_stable.zip) (最新版)|アイテムリソースの更新|
+|[v1.1.0](downloads/MultiCommentViewer_v1.1.0_stable.zip) (最新版)|アイテム名の自動取得に対応|
+|[v1.0.3](downloads/MultiCommentViewer_v1.0.3_stable.zip)|アイテムリソースの更新|
 |[v1.0.2](downloads/MultiCommentViewer_v1.0.2_stable.zip)|アイテムリソースを外部ファイルから読み込むように変更<br>`settings/mixch_item.txt` に追記することで新アイテム名を表示可能|
 |[v1.0.1](downloads/MultiCommentViewer_v1.0.1_stable.zip)|ミクリンピック系アイテム名の追加|
 |[v1.0.0](downloads/MultiCommentViewer_v1.0.0_stable.zip)|初期リリース|
@@ -48,7 +45,7 @@
 |---|---|
 |過去のコメントは取得できますか？|できません。|
 |ぽいぽいの数がアプリの表示と違いませんか？|仕様です。総数は同じになるはずです。<br><br>アプリは一定時間内に貰ったぽいぽいをまとめて表示しているようです。<br>MultiCommentViewerでは指定時間内に来たものをまとめて表示します。<br>まとめる期間の違いにより表示個数にばらつきが出ます。|
-|アイテム名が表示されません。|新アイテムはMultiCommentViewerの更新が必要です。<br>連絡を頂ければ対応します。|
+|アイテム名が表示されません。|version 1.1.0以降であればアイテム名を自動取得します。<br>新規アイテムが追加されたときはコメントビュワーを再起動してください。<br>それでも表示されない場合は連絡をください。|
 |スタンプの名称は正式ですか？|分からなかったので勝手に命名しました。|
 
 ## 問い合わせ
