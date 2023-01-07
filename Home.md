@@ -10,7 +10,8 @@
 
 |version|更新内容|
 --|--
-|[v1.2.0](downloads/MultiCommentViewer_v1.2.0_stable.zip) (最新版)|YouTubeLiveのコメント取得に対応|
+|[v1.3.0](downloads/MultiCommentViewer_v1.3.0_stable.zip) (最新版)|ガチファン対応|
+|[v1.2.0](downloads/MultiCommentViewer_v1.2.0_stable.zip)|YouTubeLiveのコメント取得に対応|
 |[v1.1.0](downloads/MultiCommentViewer_v1.1.0_stable.zip)|アイテム名の自動取得に対応|
 |[v1.0.3](downloads/MultiCommentViewer_v1.0.3_stable.zip)|アイテムリソースの更新|
 |[v1.0.2](downloads/MultiCommentViewer_v1.0.2_stable.zip)|アイテムリソースを外部ファイルから読み込むように変更<br>`settings/mixch_item.txt` に追記することで新アイテム名を表示可能|
